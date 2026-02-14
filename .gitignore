@@ -44,3 +44,6 @@ contracts/coverage.json
 
 # added 2026-10-17
 *.log
+
+# added 2026-02-14
+*.log
