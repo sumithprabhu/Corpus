@@ -66,3 +66,5 @@ await corpus.models.register({
 Full SDK docs: [npmjs.com/package/corpus-sdk](https://www.npmjs.com/package/corpus-sdk)
 
 - Updated on 2025-12-28
+
+<!-- update 2026-09-18 #1 -->
