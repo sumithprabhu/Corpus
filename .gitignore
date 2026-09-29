@@ -29,3 +29,6 @@ contracts/cache/
 contracts/typechain-types/
 contracts/coverage/
 contracts/coverage.json
+
+# added 2026-09-29
+*.log
